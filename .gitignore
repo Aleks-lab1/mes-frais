@@ -1,0 +1,10 @@
+# fichiers produits
+*.zip
+build/
+test/out/
+test/ocr_raw/
+test/ocr_prep/
+__pycache__/
+node_modules/
+.DS_Store
+test/bench*/real_*

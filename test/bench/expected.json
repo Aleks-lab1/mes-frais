@@ -1,0 +1,254 @@
+{
+ "b00.jpg": {
+  "amount": 39.0,
+  "date": "2025-01-24",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 540,
+  "blur": 1.0,
+  "ink": 50
+ },
+ "b01.jpg": {
+  "amount": 54.45,
+  "date": "2026-02-12",
+  "vat": 1.38,
+  "font": "DejaVuSansMono.ttf",
+  "w": 480,
+  "blur": 0.5,
+  "ink": 49
+ },
+ "b02.jpg": {
+  "amount": 47.9,
+  "date": "2025-12-22",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 380,
+  "blur": 0.8,
+  "ink": 54
+ },
+ "b03.jpg": {
+  "amount": 93.5,
+  "date": "2025-04-24",
+  "vat": 2.37,
+  "font": "lmmonolt10-regular.otf",
+  "w": 480,
+  "blur": 0.5,
+  "ink": 39
+ },
+ "b04.jpg": {
+  "amount": 199.35,
+  "date": "2025-11-17",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 540,
+  "blur": 0.5,
+  "ink": 32
+ },
+ "b05.jpg": {
+  "amount": 110.85,
+  "date": "2026-04-18",
+  "vat": 8.31,
+  "font": "DejaVuSansMono.ttf",
+  "w": 600,
+  "blur": 0.8,
+  "ink": 34
+ },
+ "b06.jpg": {
+  "amount": 190.8,
+  "date": "2026-06-14",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 380,
+  "blur": 1.2,
+  "ink": 79
+ },
+ "b07.jpg": {
+  "amount": 101.75,
+  "date": "2025-03-14",
+  "vat": 2.58,
+  "font": "lmmonolt10-regular.otf",
+  "w": 600,
+  "blur": 0.8,
+  "ink": 65
+ },
+ "b08.jpg": {
+  "amount": 111.6,
+  "date": "2025-10-20",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 380,
+  "blur": 1.2,
+  "ink": 63
+ },
+ "b09.jpg": {
+  "amount": 104.95,
+  "date": "2025-06-10",
+  "vat": 7.86,
+  "font": "DejaVuSansMono.ttf",
+  "w": 380,
+  "blur": 0.5,
+  "ink": 58
+ },
+ "b10.jpg": {
+  "amount": 180.5,
+  "date": "2026-09-01",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 600,
+  "blur": 1.2,
+  "ink": 70
+ },
+ "b11.jpg": {
+  "amount": 54.7,
+  "date": "2025-07-26",
+  "vat": 4.1,
+  "font": "lmmonolt10-regular.otf",
+  "w": 380,
+  "blur": 1.0,
+  "ink": 28
+ },
+ "b12.jpg": {
+  "amount": 205.65,
+  "date": "2025-01-04",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 430,
+  "blur": 1.0,
+  "ink": 93
+ },
+ "b13.jpg": {
+  "amount": 90.6,
+  "date": "2026-06-13",
+  "vat": 6.79,
+  "font": "DejaVuSansMono.ttf",
+  "w": 430,
+  "blur": 1.2,
+  "ink": 99
+ },
+ "b14.jpg": {
+  "amount": 41.0,
+  "date": "2025-11-10",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 380,
+  "blur": 0.5,
+  "ink": 74
+ },
+ "b15.jpg": {
+  "amount": 166.4,
+  "date": "2026-09-18",
+  "vat": 12.47,
+  "font": "lmmonolt10-regular.otf",
+  "w": 430,
+  "blur": 0.8,
+  "ink": 59
+ },
+ "b16.jpg": {
+  "amount": 199.65,
+  "date": "2026-07-25",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 540,
+  "blur": 0.8,
+  "ink": 53
+ },
+ "b17.jpg": {
+  "amount": 113.0,
+  "date": "2026-03-28",
+  "vat": 8.47,
+  "font": "DejaVuSansMono.ttf",
+  "w": 380,
+  "blur": 0.8,
+  "ink": 53
+ },
+ "b18.jpg": {
+  "amount": 45.95,
+  "date": "2025-06-06",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 480,
+  "blur": 0.5,
+  "ink": 100
+ },
+ "b19.jpg": {
+  "amount": 124.4,
+  "date": "2025-07-27",
+  "vat": 9.32,
+  "font": "lmmonolt10-regular.otf",
+  "w": 600,
+  "blur": 1.2,
+  "ink": 60
+ },
+ "b20.jpg": {
+  "amount": 188.85,
+  "date": "2025-09-01",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 600,
+  "blur": 1.0,
+  "ink": 56
+ },
+ "b21.jpg": {
+  "amount": 112.1,
+  "date": "2025-06-04",
+  "vat": 2.84,
+  "font": "DejaVuSansMono.ttf",
+  "w": 540,
+  "blur": 1.2,
+  "ink": 87
+ },
+ "b22.jpg": {
+  "amount": 34.65,
+  "date": "2025-03-05",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 430,
+  "blur": 0.8,
+  "ink": 97
+ },
+ "b23.jpg": {
+  "amount": 98.0,
+  "date": "2026-05-02",
+  "vat": 7.34,
+  "font": "lmmonolt10-regular.otf",
+  "w": 540,
+  "blur": 0.5,
+  "ink": 64
+ },
+ "b24.jpg": {
+  "amount": 62.8,
+  "date": "2026-06-20",
+  "vat": null,
+  "font": "FreeMono.ttf",
+  "w": 380,
+  "blur": 1.2,
+  "ink": 48
+ },
+ "b25.jpg": {
+  "amount": 62.9,
+  "date": "2025-08-03",
+  "vat": 1.59,
+  "font": "DejaVuSansMono.ttf",
+  "w": 480,
+  "blur": 1.2,
+  "ink": 81
+ },
+ "b26.jpg": {
+  "amount": 43.95,
+  "date": "2025-02-15",
+  "vat": null,
+  "font": "LiberationMono-Regular.ttf",
+  "w": 480,
+  "blur": 1.2,
+  "ink": 101
+ },
+ "b27.jpg": {
+  "amount": 122.45,
+  "date": "2026-03-15",
+  "vat": 9.18,
+  "font": "lmmonolt10-regular.otf",
+  "w": 430,
+  "blur": 1.2,
+  "ink": 81
+ }
+}

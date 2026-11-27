@@ -1,0 +1,112 @@
+{
+ "migros.jpg": {
+  "date": "2026-02-17",
+  "amount": 23.45,
+  "vat": 0.78,
+  "merchant": "Migros",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "coop.jpg": {
+  "date": "2026-03-04",
+  "amount": 45.9,
+  "vat": 1.43,
+  "merchant": "Coop",
+  "currency": "CHF",
+  "payment": "TWINT"
+ },
+ "restaurant.jpg": {
+  "date": "2026-03-03",
+  "amount": 51.5,
+  "vat": 3.86,
+  "merchant": "Café du Marché",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "shell.jpg": {
+  "date": "2026-03-05",
+  "amount": 79.2,
+  "vat": 5.94,
+  "merchant": "Shell",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "parking.jpg": {
+  "date": "2026-02-28",
+  "amount": 12.0,
+  "vat": null,
+  "merchant": "Parking Plainpalais",
+  "currency": "CHF"
+ },
+ "carrefour.jpg": {
+  "date": "2026-02-14",
+  "amount": 34.56,
+  "vat": 5.76,
+  "merchant": "Carrefour",
+  "currency": "EUR",
+  "payment": "Carte"
+ },
+ "bahnhof.jpg": {
+  "date": "2026-02-22",
+  "amount": 64.5,
+  "vat": 4.84,
+  "merchant": "Restaurant Bahnhof",
+  "currency": "CHF",
+  "payment": "Espèces"
+ },
+ "hornbach.jpg": {
+  "date": "2026-01-19",
+  "amount": 1245.6,
+  "vat": 93.34,
+  "merchant": "Hornbach",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "split_total.jpg": {
+  "date": "2026-04-09",
+  "amount": 18.7,
+  "vat": null,
+  "merchant": "Boulangerie Fleury",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "restaurant_clean.png": {
+  "date": "2026-03-03",
+  "amount": 51.5,
+  "vat": 3.86,
+  "merchant": "Café du Marché",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "coop_sideways.jpg": {
+  "date": "2026-03-04",
+  "amount": 45.9,
+  "vat": 1.43,
+  "merchant": "Coop",
+  "currency": "CHF",
+  "payment": "TWINT",
+  "note": "rotated 90"
+ },
+ "shell_scan.tif": {
+  "date": "2026-03-05",
+  "amount": 79.2,
+  "vat": 5.94,
+  "merchant": "Shell",
+  "currency": "CHF",
+  "payment": "Carte"
+ },
+ "parking.webp": {
+  "date": "2026-02-28",
+  "amount": 12.0,
+  "vat": null,
+  "merchant": "Parking Plainpalais",
+  "currency": "CHF"
+ },
+ "facture_swisscom.pdf": {
+  "date": "2026-02-05",
+  "amount": 89.9,
+  "vat": 6.74,
+  "merchant": "Swisscom",
+  "currency": "CHF"
+ }
+}

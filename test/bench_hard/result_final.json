@@ -1,0 +1,263 @@
+{
+ "h00.jpg": {
+  "amount": 39.0,
+  "date": "2025-01-24",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.9,
+  "ocr_calls": 3
+ },
+ "h01.jpg": {
+  "amount": 8.17,
+  "date": "",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h02.jpg": {
+  "amount": 101.8,
+  "date": "2025-09-24",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.9,
+  "ocr_calls": 3
+ },
+ "h03.jpg": {
+  "amount": 172.3,
+  "date": "2026-10-13",
+  "vat": 4.37,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.9,
+  "ocr_calls": 3
+ },
+ "h04.jpg": {
+  "amount": 199.35,
+  "date": "2025-11-17",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.9,
+  "ocr_calls": 3
+ },
+ "h05.jpg": {
+  "amount": 110.85,
+  "date": "2026-04-18",
+  "vat": 8.31,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.6,
+  "ocr_calls": 3
+ },
+ "h06.jpg": {
+  "amount": 190.8,
+  "date": "2026-06-14",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 2.0,
+  "ocr_calls": 3
+ },
+ "h07.jpg": {
+  "amount": 101.75,
+  "date": "2025-03-14",
+  "vat": 2.58,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.5,
+  "ocr_calls": 3
+ },
+ "h08.jpg": {
+  "amount": 14.0,
+  "date": "2025-07-04",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h09.jpg": {
+  "amount": 116.5,
+  "date": "2025-03-12",
+  "vat": 8.73,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.7,
+  "ocr_calls": 3
+ },
+ "h10.jpg": {
+  "amount": 37.95,
+  "date": "2026-05-02",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 2.0,
+  "ocr_calls": 3
+ },
+ "h11.jpg": {
+  "amount": 88.95,
+  "date": "2026-10-24",
+  "vat": 6.67,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.4,
+  "ocr_calls": 3
+ },
+ "h12.jpg": {
+  "amount": 141.0,
+  "date": "2025-05-12",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h13.jpg": {
+  "amount": 86.55,
+  "date": "2025-06-14",
+  "vat": 6.49,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h14.jpg": {
+  "amount": null,
+  "date": "",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 2.1,
+  "ocr_calls": 3
+ },
+ "h15.jpg": {
+  "amount": 165.9,
+  "date": "2025-07-08",
+  "vat": 12.43,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h16.jpg": {
+  "amount": 20.65,
+  "date": "2025-04-13",
+  "vat": 2.38,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.7,
+  "ocr_calls": 3
+ },
+ "h17.jpg": {
+  "amount": 163.9,
+  "date": "2026-04-09",
+  "vat": 12.28,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h18.jpg": {
+  "amount": 14.0,
+  "date": "2025-04-21",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.7,
+  "ocr_calls": 3
+ },
+ "h19.jpg": {
+  "amount": 75.35,
+  "date": "2025-10-22",
+  "vat": 5.65,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.4,
+  "ocr_calls": 3
+ },
+ "h20.jpg": {
+  "amount": 215.6,
+  "date": "2025-10-26",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.7,
+  "ocr_calls": 3
+ },
+ "h21.jpg": {
+  "amount": 82.75,
+  "date": "2025-02-08",
+  "vat": 6.2,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.5,
+  "ocr_calls": 3
+ },
+ "h22.jpg": {
+  "amount": 154.35,
+  "date": "2025-04-07",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.8,
+  "ocr_calls": 3
+ },
+ "h23.jpg": {
+  "amount": 28.6,
+  "date": "2025-03-02",
+  "vat": 2.14,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.6,
+  "ocr_calls": 3
+ },
+ "h24.jpg": {
+  "amount": 164.99,
+  "date": "2020-10-24",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 2.3,
+  "ocr_calls": 3
+ },
+ "h25.jpg": {
+  "amount": 92.9,
+  "date": "2025-07-04",
+  "vat": 2.35,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.6,
+  "ocr_calls": 3
+ },
+ "h26.jpg": {
+  "amount": 50.6,
+  "date": "2025-08-17",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.7,
+  "ocr_calls": 3
+ },
+ "h27.jpg": {
+  "amount": 52.75,
+  "date": "2025-02-26",
+  "vat": 1.34,
+  "ok_amount": true,
+  "ok_date": false,
+  "secs": 1.3,
+  "ocr_calls": 3
+ },
+ "real_pizzeria.jpg": {
+  "amount": 52.0,
+  "date": "2025-02-07",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.4,
+  "ocr_calls": 3
+ }
+}

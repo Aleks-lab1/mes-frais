@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#1B2A4E">
+  <meta name="description" content="Photographiez vos tickets de caisse et factures : Mes Frais lit le montant et la date, renomme la photo et prépare le tableau Excel de l'année.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Mes Frais">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/app.css">
+  <title>Mes Frais</title>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M12 6h24v34l-4-3-4 3-4-3-4 3-4-3-4 3z" fill="#fff" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M17 15h14M17 21h14M17 27h8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="34" cy="34" r="9" fill="#6B3FA0"/>
+          <path d="M30 34.2l2.8 2.8 5.2-5.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Mes Frais</span>
+      </div>
+      <button id="btn-settings" class="topbar-btn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span>Réglages</span>
+      </button>
+    </header>
+
+    <div id="team-bar" class="team-bar" hidden>
+      <button id="team-name" class="team-name" type="button" aria-label="Espace de la société : réglages"></button>
+      <button id="sync-pill" class="sync-pill" type="button" title="Mettre à jour maintenant"></button>
+    </div>
+
+    <main id="home" class="home">
+      <div id="install-banner" class="banner" hidden>
+        <p>Installez Mes Frais sur cet appareil pour l'ouvrir comme une application, même sans internet.</p>
+        <div class="banner-actions">
+          <button id="btn-install" class="btn btn-primary btn-small" type="button">Installer</button>
+          <button id="btn-install-later" class="btn-text" type="button">Plus tard</button>
+        </div>
+      </div>
+
+      <section class="ticket" aria-labelledby="year-label">
+        <div class="year-switch">
+          <button id="year-prev" class="year-arrow" type="button" aria-label="Année précédente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <h1 id="year-label" class="year-label">2026</h1>
+          <button id="year-next" class="year-arrow" type="button" aria-label="Année suivante">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <dl id="ticket-lines" class="ticket-lines"></dl>
+        <div class="ticket-actions">
+          <button id="btn-excel" class="btn btn-ticket" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M3 15h18M9 9v12" stroke="currentColor" stroke-width="2"/></svg>
+            <span id="btn-excel-label">Tableau Excel</span>
+          </button>
+          <button id="btn-zip" class="btn btn-ticket" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 16l5-5 4 4 3-3 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="9.5" r="1.6" fill="currentColor"/></svg>
+            <span id="btn-zip-label">Photos</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="desk-actions" aria-label="Ajouter des tickets">
+        <button id="btn-import-desk" class="btn btn-primary btn-big" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          Importer des tickets ou des factures
+        </button>
+        <p class="desk-hint">Photos (JPG, PNG, HEIC…) ou PDF. Vous pouvez aussi glisser les fichiers dans cette fenêtre.</p>
+      </section>
+
+      <section id="list" class="list" aria-label="Tickets de l'année"></section>
+    </main>
+
+    <nav class="actionbar" aria-label="Ajouter un ticket">
+      <button id="btn-camera" class="btn btn-primary btn-big" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+        Photographier un ticket
+      </button>
+      <button id="btn-import" class="btn btn-secondary" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        Importer des fichiers
+      </button>
+    </nav>
+  </div>
+
+  <input type="file" id="in-camera" accept="image/*" capture="environment" hidden>
+  <input type="file" id="in-files" multiple hidden>
+  <input type="file" id="in-restore" accept=".zip,application/zip" hidden>
+
+  <!-- Vérification / modification d'un ticket -->
+  <div id="review" class="sheet" role="dialog" aria-modal="true" aria-labelledby="rv-title" hidden>
+    <div class="sheet-bar">
+      <button id="rv-close" class="btn-text sheet-close" type="button">Fermer</button>
+      <h2 id="rv-title" class="sheet-title">Vérifiez le ticket</h2>
+      <span id="rv-count" class="sheet-count"></span>
+    </div>
+    <div class="sheet-body review-body">
+      <figure class="rv-photo">
+        <div class="rv-frame">
+          <button id="rv-zoom" class="rv-img-btn" type="button" aria-label="Agrandir la photo">
+            <img id="rv-img" alt="">
+          </button>
+          <div id="rv-stamp" class="stamp" aria-hidden="true"><span>Enregistré</span></div>
+          <div id="rv-loading" class="rv-loading" hidden><span class="spinner" aria-hidden="true"></span></div>
+        </div>
+        <figcaption class="rv-tools">
+          <button id="rv-rotate" class="btn btn-small btn-plain" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Tourner
+          </button>
+          <button id="rv-retake" class="btn btn-small btn-plain" type="button">Reprendre la photo</button>
+          <button id="rv-download" class="btn btn-small btn-plain" type="button" hidden>Télécharger le justificatif</button>
+        </figcaption>
+      </figure>
+
+      <form id="rv-form" class="rv-form" novalidate autocomplete="off">
+        <div id="rv-status" class="status" role="status" aria-live="polite"></div>
+        <div id="rv-dup" class="notice" hidden></div>
+
+        <div class="field field-amount" data-field="amount">
+          <label for="f-amount">Montant total payé</label>
+          <div class="amount-row">
+            <input id="f-amount" class="input input-amount" inputmode="decimal" enterkeyhint="next" placeholder="0.00">
+            <select id="f-currency" class="input select-currency" aria-label="Devise">
+              <option>CHF</option><option>EUR</option><option>USD</option><option>GBP</option>
+            </select>
+          </div>
+          <p class="hint" id="h-amount"></p>
+        </div>
+
+        <div class="field" data-field="date">
+          <label for="f-date">Date du ticket</label>
+          <input id="f-date" class="input" type="date">
+          <p class="hint" id="h-date"></p>
+        </div>
+
+        <div class="field" data-field="merchant">
+          <label for="f-merchant">Commerçant ou fournisseur</label>
+          <input id="f-merchant" class="input" autocapitalize="words" enterkeyhint="done" placeholder="Ex. Migros, Garage du Centre">
+          <p class="hint" id="h-merchant"></p>
+        </div>
+
+        <fieldset class="field" data-field="category">
+          <legend>Catégorie</legend>
+          <div id="f-category" class="chips" role="radiogroup" aria-label="Catégorie"></div>
+        </fieldset>
+
+        <details class="more" id="rv-more">
+          <summary>TVA, moyen de paiement et remarque</summary>
+          <div class="field" data-field="vat">
+            <label for="f-vat">dont TVA <span class="opt">(si elle est indiquée sur le ticket)</span></label>
+            <input id="f-vat" class="input input-short" inputmode="decimal" placeholder="0.00">
+            <p class="hint" id="h-vat"></p>
+          </div>
+          <fieldset class="field" data-field="payment">
+            <legend>Payé par</legend>
+            <div id="f-payment" class="chips" role="radiogroup" aria-label="Moyen de paiement"></div>
+          </fieldset>
+          <div class="field" data-field="note">
+            <label for="f-note">Remarque <span class="opt">(facultatif)</span></label>
+            <input id="f-note" class="input" placeholder="Ex. repas avec un client">
+          </div>
+        </details>
+
+        <p class="filename">Nom du justificatif : <span id="rv-filename" class="mono"></span></p>
+      </form>
+    </div>
+    <div class="sheet-foot">
+      <button id="rv-save" class="btn btn-primary btn-big" type="button">Enregistrer</button>
+      <div class="foot-links">
+        <button id="rv-skip" class="btn-text" type="button">Ignorer ce fichier</button>
+        <button id="rv-delete" class="btn-text danger" type="button" hidden>Supprimer ce ticket</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo en grand -->
+  <div id="viewer" class="viewer" role="dialog" aria-modal="true" aria-label="Photo du ticket" hidden>
+    <div class="viewer-bar">
+      <button id="vw-close" class="btn btn-small btn-on-dark" type="button">Fermer</button>
+      <button id="vw-toggle" class="btn btn-small btn-on-dark" type="button">Zoomer</button>
+    </div>
+    <div id="vw-scroll" class="viewer-scroll"><img id="vw-img" alt="Photo du ticket"></div>
+  </div>
+
+  <!-- Réglages -->
+  <div id="settings" class="sheet" role="dialog" aria-modal="true" aria-labelledby="st-title" hidden>
+    <div class="sheet-bar">
+      <button id="st-close" class="btn-text sheet-close" type="button">Fermer</button>
+      <h2 id="st-title" class="sheet-title">Réglages</h2>
+      <span class="sheet-count"></span>
+    </div>
+    <div class="sheet-body settings-body">
+      <section class="st-section st-team" id="st-team"></section>
+
+      <section class="st-section" id="st-install">
+        <h3>Installer l'application</h3>
+        <p>Une icône Mes Frais apparaît sur l'écran d'accueil ou le bureau, et l'application fonctionne aussi sans internet.</p>
+        <button id="st-install-btn" class="btn btn-secondary" type="button">Comment l'installer</button>
+      </section>
+
+      <section class="st-section">
+        <h3>Votre société</h3>
+        <label class="st-label" for="st-company" id="st-company-label">Nom affiché en haut du tableau Excel</label>
+        <input id="st-company" class="input" placeholder="Ex. Dupont Rénovation Sàrl">
+        <label class="st-label" for="st-currency">Devise habituelle</label>
+        <select id="st-currency" class="input input-short"><option>CHF</option><option>EUR</option><option>USD</option><option>GBP</option></select>
+      </section>
+
+      <section class="st-section">
+        <h3>Catégories</h3>
+        <ul id="st-cats" class="st-cats"></ul>
+        <div class="st-add">
+          <input id="st-cat-new" class="input" placeholder="Nouvelle catégorie" aria-label="Nom de la nouvelle catégorie">
+          <button id="st-cat-add" class="btn btn-secondary" type="button">Ajouter</button>
+        </div>
+      </section>
+
+      <section class="st-section">
+        <h3>Sauvegarde</h3>
+        <p>Vos tickets sont gardés sur cet appareil uniquement. Une sauvegarde contient tout (tableaux Excel et photos) : gardez-la en lieu sûr, ou ouvrez-la sur un autre appareil pour y retrouver vos tickets.</p>
+        <div class="st-buttons">
+          <button id="st-backup" class="btn btn-secondary" type="button">Créer une sauvegarde</button>
+          <button id="st-restore" class="btn btn-secondary" type="button">Restaurer une sauvegarde</button>
+        </div>
+        <p id="st-storage" class="st-small"></p>
+      </section>
+
+      <section class="st-section">
+        <h3>Confidentialité</h3>
+        <p>La lecture des tickets se fait sur l'appareil. Sans espace partagé, vos photos et vos montants ne quittent pas l'appareil. Avec l'espace de la société, ils sont gardés sur un serveur privé en Suisse (Zurich), visible seulement par les membres de l'espace.</p>
+      </section>
+
+      <section class="st-section st-danger" id="st-wipe-section">
+        <h3>Tout effacer</h3>
+        <p>Supprime tous les tickets et toutes les photos de cet appareil.</p>
+        <button id="st-wipe" class="btn btn-danger" type="button">Effacer toutes les données</button>
+      </section>
+      <p class="st-small st-version">Mes Frais, version <span id="st-version"></span></p>
+    </div>
+  </div>
+
+  <!-- Boîte de dialogue générique -->
+  <div id="dialog" class="dialog-wrap" hidden>
+    <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="dlg-title" aria-describedby="dlg-body">
+      <h2 id="dlg-title" class="dialog-title"></h2>
+      <div id="dlg-body" class="dialog-body"></div>
+      <div id="dlg-buttons" class="dialog-buttons"></div>
+    </div>
+  </div>
+
+  <!-- Traitement en cours -->
+  <div id="busy" class="busy" hidden>
+    <div class="busy-card" role="status" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <p id="busy-text">Un instant…</p>
+      <div class="bar"><div id="busy-bar" class="bar-fill"></div></div>
+    </div>
+  </div>
+
+  <div id="drop-overlay" class="drop-overlay" hidden><p>Déposez vos tickets ici</p></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+</body>
+</html>

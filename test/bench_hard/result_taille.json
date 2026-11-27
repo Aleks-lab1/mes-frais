@@ -1,0 +1,263 @@
+{
+ "h00.jpg": {
+  "amount": 39.0,
+  "date": "2025-01-24",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 1.0,
+  "ocr_calls": 1
+ },
+ "h01.jpg": {
+  "amount": 8.17,
+  "date": "",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h02.jpg": {
+  "amount": 101.8,
+  "date": "",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": false,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "h03.jpg": {
+  "amount": 172.3,
+  "date": "2026-10-13",
+  "vat": 4.37,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.8,
+  "ocr_calls": 1
+ },
+ "h04.jpg": {
+  "amount": 199.35,
+  "date": "2025-11-17",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.8,
+  "ocr_calls": 1
+ },
+ "h05.jpg": {
+  "amount": 116.85,
+  "date": "",
+  "vat": 8.66,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "h06.jpg": {
+  "amount": 1906.8,
+  "date": "2026-06-14",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": true,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h07.jpg": {
+  "amount": 101.76,
+  "date": "2025-03-14",
+  "vat": 2.08,
+  "ok_amount": false,
+  "ok_date": true,
+  "secs": 0.5,
+  "ocr_calls": 1
+ },
+ "h08.jpg": {
+  "amount": 14.0,
+  "date": "",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h09.jpg": {
+  "amount": 116.58,
+  "date": "",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h10.jpg": {
+  "amount": 37.95,
+  "date": "2026-05-02",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.5,
+  "ocr_calls": 1
+ },
+ "h11.jpg": {
+  "amount": 66.05,
+  "date": "2026-10-24",
+  "vat": 6.67,
+  "ok_amount": false,
+  "ok_date": true,
+  "secs": 0.5,
+  "ocr_calls": 1
+ },
+ "h12.jpg": {
+  "amount": 141.0,
+  "date": "2025-05-12",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h13.jpg": {
+  "amount": 66.55,
+  "date": "",
+  "vat": 8.18,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h14.jpg": {
+  "amount": null,
+  "date": "",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h15.jpg": {
+  "amount": null,
+  "date": "2025-07-08",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": true,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "h16.jpg": {
+  "amount": 20.65,
+  "date": "2025-04-13",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h17.jpg": {
+  "amount": 163.9,
+  "date": "",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": false,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "h18.jpg": {
+  "amount": 14.0,
+  "date": "2025-04-21",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.8,
+  "ocr_calls": 1
+ },
+ "h19.jpg": {
+  "amount": 75.35,
+  "date": "2025-10-22",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.5,
+  "ocr_calls": 1
+ },
+ "h20.jpg": {
+  "amount": 215.6,
+  "date": "2025-10-26",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h21.jpg": {
+  "amount": 2.75,
+  "date": "",
+  "vat": 0.21,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "h22.jpg": {
+  "amount": 154.35,
+  "date": "",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h23.jpg": {
+  "amount": 28.6,
+  "date": "2025-03-02",
+  "vat": 2.14,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.8,
+  "ocr_calls": 1
+ },
+ "h24.jpg": {
+  "amount": 24.1,
+  "date": "2020-10-24",
+  "vat": null,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.8,
+  "ocr_calls": 1
+ },
+ "h25.jpg": {
+  "amount": 92.98,
+  "date": "",
+  "vat": 2.35,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "h26.jpg": {
+  "amount": 50.6,
+  "date": "2025-08-17",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": true,
+  "secs": 0.7,
+  "ocr_calls": 1
+ },
+ "h27.jpg": {
+  "amount": 52.76,
+  "date": "",
+  "vat": 1.09,
+  "ok_amount": false,
+  "ok_date": false,
+  "secs": 0.6,
+  "ocr_calls": 1
+ },
+ "real_pizzeria.jpg": {
+  "amount": 52.0,
+  "date": "2026-02-07",
+  "vat": null,
+  "ok_amount": true,
+  "ok_date": false,
+  "secs": 0.7,
+  "ocr_calls": 1
+ }
+}
