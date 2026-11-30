@@ -1,5 +1,5 @@
 /* Service worker de Mes Frais : fonctionnement hors connexion + réception des fichiers partagés (Android). */
-const VERSION = '1.4.0';
+const VERSION = '1.4.1';
 const CACHE = 'mesfrais-app-' + VERSION;
 const RUNTIME = 'mesfrais-runtime-1';
 

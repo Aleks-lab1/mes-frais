@@ -28,7 +28,7 @@ import { buildYearWorkbook, buildYearZip, buildBackup, restoreBackup, BACKUP_MAR
 import * as cloud from './cloud.js';
 import { qrSvg } from './qr.js';
 
-export const VERSION = '1.4.0';
+export const VERSION = '1.4.1';
 const PAYMENTS = ['Carte', 'TWINT', 'Espèces', 'Virement', 'Autre'];
 const CURRENCIES = ['CHF', 'EUR', 'USD', 'GBP'];
 
